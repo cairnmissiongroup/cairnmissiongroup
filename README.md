@@ -1,6 +1,6 @@
 # Matt Pettijohn
 
-**Managing Director · [Proof to Publish](https://prooftopublish.com) | Web applications & business automation**
+**Managing Director · [Proof to Publish](https://github.com/prooftopublish) | Web applications & business automation**
 
 I help small businesses turn manual processes into practical digital tools: websites, ordering workflows, quote calculators, dashboards and operational systems. My background includes 20 years in the U.S. Army and enterprise IT support.
 
@@ -16,8 +16,8 @@ Fictional food-truck demo with a mobile-friendly menu, cart, pickup ordering, cu
 
 | Project | What it demonstrates | Explore |
 | --- | --- | --- |
-| **Business quote builder** | Configurable pricing and transparent cost breakdowns; runnable JavaScript example with six passing tests | [Source & tests](https://github.com/prooftopublish/quote-calculator-example) · [Case study](https://github.com/prooftopublish/portfolio#quote-calculator) |
-| **Procurement workflow** | Opportunity discovery, readiness, compliance and operational tracking | [Case study](https://github.com/prooftopublish/portfolio#procurement-workflow) |
+| **Business quote builder** | Configurable pricing and transparent cost breakdowns; runnable JavaScript example with ten locally verified tests | [Source & tests](https://github.com/prooftopublish/portfolio/blob/main/quote-calculator.test.mjs) · [Case study](https://github.com/prooftopublish/portfolio#quote-builder) |
+| **Procurement workflow** | Opportunity discovery, readiness, compliance and operational tracking | [Case study](https://github.com/prooftopublish/portfolio#procurement-workspace) |
 | **Service-business website** | Mobile-friendly web migration and customer intake | [Case study](https://github.com/prooftopublish/portfolio#service-business-website) |
 | **Community scheduling** | Administrative workflow and public program publishing | [Case study](https://github.com/prooftopublish/portfolio#community-scheduling) |
 
