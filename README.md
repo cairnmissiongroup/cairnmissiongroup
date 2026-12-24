@@ -4,15 +4,22 @@
 
 I help small businesses turn manual processes into practical digital tools: websites, ordering workflows, quote calculators, dashboards and operational systems. My background includes 20 years in the U.S. Army and enterprise IT support.
 
+## Featured project — El Comal Rojo
+
+[![Live storefront for the El Comal Rojo food-truck demo](https://github.com/prooftopublish/el-comal-rojo/raw/main/storefront.jpg)](https://el-comal-rojo.pages.dev/)
+
+Fictional food-truck demo with a mobile-friendly menu, cart, pickup ordering, currency display and a mini-game. Browser QA verified currency switching and cart persistence; the case study includes the original historical frontend prototype.
+
+**[Live demo](https://el-comal-rojo.pages.dev/)** · **[Case study, source and test evidence](https://github.com/prooftopublish/el-comal-rojo)**
+
 ## Selected work
 
 | Project | What it demonstrates | Explore |
 | --- | --- | --- |
-| **El Comal Rojo** | Fictional food-truck demo: menu, cart, pickup ordering and currency display | [Live demo](https://el-comal-rojo.pages.dev/) · [Case study](https://github.com/prooftopublish/el-comal-rojo) |
-| **Business quote builder** | Configurable pricing and transparent cost breakdowns | [Portfolio](https://github.com/prooftopublish/portfolio#quote-calculator) |
-| **Procurement workflow** | Opportunity discovery, readiness, compliance and operational tracking | [Portfolio](https://github.com/prooftopublish/portfolio#procurement-workflow) |
-| **Service-business website** | Mobile-friendly web migration and customer intake | [Portfolio](https://github.com/prooftopublish/portfolio#service-business-website) |
-| **Community scheduling** | Administrative workflow and public program publishing | [Portfolio](https://github.com/prooftopublish/portfolio#community-scheduling) |
+| **Business quote builder** | Configurable pricing and transparent cost breakdowns; runnable JavaScript example with six passing tests | [Source & tests](https://github.com/prooftopublish/quote-calculator-example) · [Case study](https://github.com/prooftopublish/portfolio#quote-calculator) |
+| **Procurement workflow** | Opportunity discovery, readiness, compliance and operational tracking | [Case study](https://github.com/prooftopublish/portfolio#procurement-workflow) |
+| **Service-business website** | Mobile-friendly web migration and customer intake | [Case study](https://github.com/prooftopublish/portfolio#service-business-website) |
+| **Community scheduling** | Administrative workflow and public program publishing | [Case study](https://github.com/prooftopublish/portfolio#community-scheduling) |
 
 ## Tools and delivery
 
